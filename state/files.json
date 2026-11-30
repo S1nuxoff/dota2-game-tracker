@@ -1,10 +1,10 @@
 {
- "dota2-data": "e37677823a285ecf5ad0cf0433879b7b48ce3ce2",
- "dota2-images": "821d4eb8a5935d4d68ea974987c496ea01a7d32d",
+ "dota2-data": "0f19f50d626bbf9b6f428244b9ddf960626e6507",
+ "dota2-images": "352842a7c5ebc630d5cdd35ca0da57b6cb6ae381",
  "dota2-videos": "91c6fcca5baf9cbb8a481d0b90e811fb19c122d5",
- "dota2-models": "68cbb7003f4d73806329ac4005b5554cac3aed46",
- "dota2-sounds": "e9681d8ce3544729c54c0879d21eb61915beeee1",
- "dota2-particles": "5710b13bc349810bc8aefe9ad2b812b8b8660f4c",
- "dota2-maps": "70e1c95b6487304e3f22465215d0b093a93c46ed",
+ "dota2-models": "2ffeef9ac88c9faea5ab2eb07bc8ef540751020b",
+ "dota2-sounds": "aaa75e29cc3b88e95cfe6ea8d93ce44c0308d9be",
+ "dota2-particles": "cf6b7bfc14f35bf357a826f62343289bb3d63f87",
+ "dota2-maps": "0bbb5f1f13fee01348516d3139437df0c69e3886",
  "dota2-textures": "fae91907f175aab263e737377c39120346122d2e"
 }

@@ -1,5 +1,5 @@
 {
- "manifest": "7205291707911994239",
+ "manifest": "2413546771360826515",
  "models": {
   "models/heroes/antimage/antimage_weapon.vmdl": {
    "hash": "f1fb0cb6",
@@ -317557,6 +317557,23 @@
     "materials/models/items/tidehunter/tidehunter_carnival/tidehunter_carnival_weapon_chain_vmat_g_tmasks2_899077f1.vtex_c",
     "materials/models/items/world/towers/radiant_tower_crownfall/bird_tower/crownfall_tower_radiant_avilliva_detail_psd_47c73271.vtex_c",
     "particles/models/heroes/tidehunter/tidehunter_carnival_chain_link.vmdl_c"
+   ],
+   "cloth": false,
+   "flex": false
+  },
+  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.vmdl": {
+   "hash": "d73d72b7",
+   "deps": [
+    "materials/cubemaps/blue_day_cube_psd_3e67c8f2.vtex_c",
+    "materials/default/default_detail2_tga_70788555.vtex_c",
+    "materials/models/heroes/windrunner/windrunner_diffusewarp_psd_242ab4cc.vtex_c",
+    "materials/models/heroes/windrunner/windrunner_fresnelwarprim_tga_75080bc.vtex_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/dark_carnival_windranger_head_alt_color_tga_10bbbcc7.vtex_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/dark_carnival_windranger_head_alt_detailmask_tga_6a45e1f8.vtex_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/dark_carnival_windranger_head_alt_normal_tga_60e654ee.vtex_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/dark_carnival_windranger_head_alt_specmask_tga_8cce5a1c.vtex_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.vmat_c",
+    "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.vmdl_c"
    ],
    "cloth": false,
    "flex": false

@@ -36152,8 +36152,8 @@
    }
   },
   "dota": {
-   "sha": "a955e60bc9f556d563f15ce345a1fdff0406418c",
-   "size": 404402588,
+   "sha": "ee80b3d697cd712d400c3278d0e1348a3bc6b4e7",
+   "size": 404393236,
    "info": {
     "light": {
      "color": [
@@ -36243,8 +36243,8 @@
    }
   },
   "dota_autumn": {
-   "sha": "a6d219e55c769f666abd67d0be8cff2c13a93bb0",
-   "size": 407684752,
+   "sha": "dbf7dd32e2e888208f6569065b191fcf27427ab0",
+   "size": 407691588,
    "info": {
     "light": {
      "color": [
@@ -36289,8 +36289,8 @@
    }
   },
   "dota_cavern": {
-   "sha": "e10789535b8a850b23c3a6b7bec481682365e8c5",
-   "size": 453352480,
+   "sha": "90ee3285f30ae4e83d3bd8fe57a13f4a8ddf8971",
+   "size": 453361500,
    "info": {
     "light": {
      "color": [
@@ -36335,8 +36335,8 @@
    }
   },
   "dota_coloseum": {
-   "sha": "1bf0bef237f53e2359a6f8bf94a83078b3ad12ac",
-   "size": 446786284,
+   "sha": "b07c6cb32fda5ff20939e31bad913b1352f97ce8",
+   "size": 446793828,
    "info": {
     "light": {
      "color": [
@@ -36427,8 +36427,8 @@
    }
   },
   "dota_desert": {
-   "sha": "491144c8a7acdf5e7a3b03dd7ee2bf18c12d9c74",
-   "size": 420340168,
+   "sha": "a6d7dc18d22884552ce5a78d096ac8cd8d36e11c",
+   "size": 420305496,
    "info": {
     "light": {
      "color": [
@@ -38263,8 +38263,8 @@
    }
   },
   "dota_journey": {
-   "sha": "636a5ebf3dc2a50bfc88803e6e82d6b46cd42dab",
-   "size": 407145932,
+   "sha": "fc9f4c12ecdc3141b53a0343cce03fa3b9b68ecc",
+   "size": 407126380,
    "info": {
     "light": {
      "color": [
@@ -38299,8 +38299,8 @@
    }
   },
   "dota_jungle": {
-   "sha": "ded4bb952fccaf580bd0f5b8e2cdc0e83be1421e",
-   "size": 433784888,
+   "sha": "6ab83dfbb61a9ecb9783d7a560a691f08081a566",
+   "size": 433858676,
    "info": {
     "light": {
      "color": [
@@ -38391,8 +38391,8 @@
    }
   },
   "dota_reef": {
-   "sha": "396b7f537140b7dd446789af83ce53dd427cbf99",
-   "size": 428711836,
+   "sha": "735e323a05448c86926ec9d6af413321a504b385",
+   "size": 428718096,
    "info": {
     "light": {
      "color": [
@@ -38437,8 +38437,8 @@
    }
   },
   "dota_sfm": {
-   "sha": "c66b68bf92a2e1875a39ca02d3b032977acf90b3",
-   "size": 365504416,
+   "sha": "74be6bab9efe124636aae322911b1570ed0d474c",
+   "size": 368828548,
    "info": {
     "light": {
      "color": [
@@ -38680,81 +38680,9 @@
        0
       ],
       "color": [
-       2.412,
-       0.424,
-       0.141
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
        0,
        0.596,
        0.651
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
-       2.412,
-       0.424,
-       0.141
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
-       2.412,
-       0.424,
-       0.141
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
-       2.412,
-       0.424,
-       0.141
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
-       2.412,
-       0.424,
-       0.141
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
-       2.412,
-       0.424,
-       0.141
       ]
      },
      {
@@ -38839,54 +38767,6 @@
        0,
        0.596,
        0.651
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
-       2.412,
-       0.424,
-       0.141
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
-       2.412,
-       0.424,
-       0.141
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
-       2.412,
-       0.424,
-       0.141
-      ]
-     },
-     {
-      "position": [
-       0,
-       0,
-       0
-      ],
-      "color": [
-       2.412,
-       0.424,
-       0.141
       ]
      },
      {
@@ -39805,8 +39685,8 @@
    }
   },
   "dota_spring": {
-   "sha": "8010f152821edaac1e4aafce4cd5e5526bbc083f",
-   "size": 397245992,
+   "sha": "542a6f3fb741be0fcf1d8419745ecb44516d6e24",
+   "size": 396816616,
    "info": {
     "light": {
      "color": [
@@ -39851,8 +39731,8 @@
    }
   },
   "dota_summer": {
-   "sha": "b7ddf08aa60a6c58d0a12f0eb92840f3f02720e5",
-   "size": 390894416,
+   "sha": "dd0d1e2dcd081254f9d7f3835e9e204cf6bb0f39",
+   "size": 390670668,
    "info": {
     "light": {
      "color": [
@@ -39897,8 +39777,8 @@
    }
   },
   "dota_ti10": {
-   "sha": "1d14658f6321ae5f7bfedf49141de54bee8149a1",
-   "size": 392153996,
+   "sha": "22951e371e754557a7cee1eba95d6cec2b3c444a",
+   "size": 393190344,
    "info": {
     "light": {
      "color": [
@@ -39989,8 +39869,8 @@
    }
   },
   "dota_winter": {
-   "sha": "2bc9da0a5d177facb905719ed3449c4e012ef47e",
-   "size": 428435216,
+   "sha": "a310e1da60c587217140dd08f6f551ce8f792d21",
+   "size": 428649072,
    "info": {
     "light": {
      "color": [
@@ -64519,8 +64399,8 @@
    }
   },
   "dota_carnival": {
-   "sha": "d6bf0def2364e1cca75d60f2cf40723a9ed74fe3",
-   "size": 1078836920,
+   "sha": "8f3d14ab670b1accc8648e4491ddf3ada864556d",
+   "size": 1078910424,
    "info": {
     "light": {
      "color": [
@@ -64565,8 +64445,8 @@
    }
   },
   "events/dark_carnival/dark_carnival_dashboard_act2": {
-   "sha": "1abd233d5070dad625ccb4cb76522acbb297452d",
-   "size": 33915420,
+   "sha": "7dc79cf0185e9332e6d1763559c2702dc9404e07",
+   "size": 33914000,
    "info": {
     "light": {
      "color": [

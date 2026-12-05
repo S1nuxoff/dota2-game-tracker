@@ -19083,7 +19083,8 @@
   "models/ui/gear/ui_gear_flat.glb": 130380,
   "particles/models/heroes/tidehunter/tidehunter_carnival_chain_link.glb": 184908,
   "particles/econ/items/ringmaster/cogliacci/cogliacci_particle_knife.glb": 21594768,
-  "particles/models/heroes/tidehunter/tidehunter_carnival_chain_model.glb": 1526744
+  "particles/models/heroes/tidehunter/tidehunter_carnival_chain_model.glb": 1526744,
+  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.glb": 2065984
  },
  "failed": {
   "models/development/invisiblebox.glb": 232,
@@ -336340,6 +336341,24 @@
     "tidehunter_carnival_weapon_chain_vmat_g_tmasks2_899077f1",
     "tidehunter_carnival_weapon_chain_normal_psd_3e8f6b7d"
    ]
+  ],
+  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.glb": [
+   2065984,
+   0.58,
+   0.943,
+   0.625,
+   2090,
+   1,
+   [
+    "dark_carnival_windranger_head_alt_color_tga_10bbbcc7",
+    "blue_day_cube_psd_3e67c8f2",
+    "default_detail2_tga_70788555",
+    "windrunner_diffusewarp_psd_242ab4cc",
+    "windrunner_fresnelwarprim_tga_75080bc",
+    "dark_carnival_windranger_head_alt_detailmask_tga_6a45e1f8",
+    "dark_carnival_windranger_head_alt_specmask_tga_8cce5a1c",
+    "dark_carnival_windranger_head_alt_normal_tga_60e654ee"
+   ]
   ]
  },
  "top": {
@@ -355426,6 +355445,7 @@
   "models/ui/gear/ui_gear_flat.glb": 130380,
   "particles/models/heroes/tidehunter/tidehunter_carnival_chain_link.glb": 184908,
   "particles/models/heroes/tidehunter/tidehunter_carnival_chain_model.glb": 1526744,
-  "particles/econ/items/ringmaster/cogliacci/cogliacci_particle_knife.glb": 21594768
+  "particles/econ/items/ringmaster/cogliacci/cogliacci_particle_knife.glb": 21594768,
+  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.glb": 2065984
  }
 }

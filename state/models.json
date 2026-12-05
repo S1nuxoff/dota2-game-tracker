@@ -1,5 +1,5 @@
 {
- "manifest": "2413546771360826515",
+ "manifest": "8500636006472726867",
  "models": {
   "models/heroes/antimage/antimage_weapon.vmdl": {
    "hash": "f1fb0cb6",
@@ -311653,7 +311653,7 @@
    "flex": false
   },
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.vmdl": {
-   "hash": "1400cceb",
+   "hash": "a00d137f",
    "deps": [
     "materials/cubemaps/blue_day_cube_psd_3e67c8f2.vtex_c",
     "materials/default/default_detail2_tga_70788555.vtex_c",
@@ -311666,7 +311666,7 @@
     "materials/models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.vmat_c",
     "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.vmdl_c"
    ],
-   "cloth": false,
+   "cloth": true,
    "flex": false
   },
   "models/items/ringmaster/cogliacci/cogliacci_armor.vmdl": {
@@ -317562,7 +317562,7 @@
    "flex": false
   },
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.vmdl": {
-   "hash": "d73d72b7",
+   "hash": "d0a232c6",
    "deps": [
     "materials/cubemaps/blue_day_cube_psd_3e67c8f2.vtex_c",
     "materials/default/default_detail2_tga_70788555.vtex_c",
@@ -317575,7 +317575,7 @@
     "materials/models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.vmat_c",
     "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.vmdl_c"
    ],
-   "cloth": false,
+   "cloth": true,
    "flex": false
   }
  },

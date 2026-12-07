@@ -18800,7 +18800,7 @@
   "models/items/wards/dark_carnival_ward/dark_carnival_ward.glb": 1281396,
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_back.glb": 2207604,
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head.glb": 1940384,
-  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.glb": 2067240,
+  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.glb": 2087668,
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_offhand.glb": 1478548,
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_shoulders.glb": 3096088,
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_weapon.glb": 2233908,
@@ -19084,7 +19084,7 @@
   "particles/models/heroes/tidehunter/tidehunter_carnival_chain_link.glb": 184908,
   "particles/econ/items/ringmaster/cogliacci/cogliacci_particle_knife.glb": 21594768,
   "particles/models/heroes/tidehunter/tidehunter_carnival_chain_model.glb": 1526744,
-  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.glb": 2065984
+  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.glb": 2087620
  },
  "failed": {
   "models/development/invisiblebox.glb": 232,
@@ -332045,12 +332045,12 @@
    ]
   ],
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.glb": [
-   2067240,
+   2087668,
    0.58,
    0.943,
    0.625,
    2090,
-   0,
+   1,
    [
     "dark_carnival_windranger_head_alt_color_tga_10bbbcc7",
     "blue_day_cube_psd_3e67c8f2",
@@ -336343,7 +336343,7 @@
    ]
   ],
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.glb": [
-   2065984,
+   2087620,
    0.58,
    0.943,
    0.625,
@@ -355163,7 +355163,7 @@
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_back.glb": 2207604,
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head.glb": 1940384,
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_offhand.glb": 1478548,
-  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.glb": 2067240,
+  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.glb": 2087668,
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_shoulders.glb": 3096088,
   "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_weapon.glb": 2233908,
   "models/items/world/towers/carnival_tower_dire/carnvial_tower_dire.glb": 12961564,
@@ -355446,6 +355446,6 @@
   "particles/models/heroes/tidehunter/tidehunter_carnival_chain_link.glb": 184908,
   "particles/models/heroes/tidehunter/tidehunter_carnival_chain_model.glb": 1526744,
   "particles/econ/items/ringmaster/cogliacci/cogliacci_particle_knife.glb": 21594768,
-  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.glb": 2065984
+  "models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.glb": 2087620
  }
 }

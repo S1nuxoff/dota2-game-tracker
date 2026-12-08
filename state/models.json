@@ -1,5 +1,5 @@
 {
- "manifest": "7083498933086022959",
+ "manifest": "5728774557638329713",
  "models": {
   "models/heroes/antimage/antimage_weapon.vmdl": {
    "hash": "f1fb0cb6",
@@ -312363,7 +312363,7 @@
    "flex": false
   },
   "models/dark_carnival_act2/bigtop.vmdl": {
-   "hash": "b9213fc5",
+   "hash": "c61d88e9",
    "deps": [
     "materials/dark_carnival/cart_black.vmat_c",
     "materials/dark_carnival/cart_black_vmat_g_tcolor_451e0ba2.vtex_c",
@@ -312413,7 +312413,7 @@
    "flex": false
   },
   "models/dark_carnival_act2/ending_track.vmdl": {
-   "hash": "72cd6df4",
+   "hash": "c103c8dd",
    "deps": [
     "materials/dark_carnival_act2/ending_track.vmat_c",
     "materials/dark_carnival_act2/ending_track_color_psd_464e86a0.vtex_c",
@@ -312513,7 +312513,7 @@
    "flex": false
   },
   "models/dark_carnival_act2/gondola_substation.vmdl": {
-   "hash": "e12c6daa",
+   "hash": "271fcdde",
    "deps": [
     "materials/dark_carnival_act2/gondola_substation.vmat_c",
     "materials/dark_carnival_act2/gondola_substation_color_psd_e3a70288.vtex_c",
@@ -322084,9 +322084,9 @@
   "models/vr/auto_chap_model.vmdl": 3089894414,
   "models/vr/helper_safearea.vmdl": 256071397
  },
- "dynamicMaterials": "bd723aa4",
+ "dynamicMaterials": "72908728",
  "cubeMaps": {
-  "materials": "bd723aa4",
+  "materials": "72908728",
   "files": [
    "maps/backgrounds/models/frontpage_nemestice_device/materials/metal_soft_cube_png_2a6b5c2.vtex_c",
    "maps/cavern_assets/models/crystals/bismuth_cube_psd_d6268c86.vtex_c",

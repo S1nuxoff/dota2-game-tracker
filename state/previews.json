@@ -18674,10 +18674,10 @@
   "models/dark_carnival_act2/arena_buttress.glb": 492584,
   "models/dark_carnival_act2/arena_carousel_engine.glb": 276396,
   "models/dark_carnival_act2/bridge.glb": 751512,
-  "models/dark_carnival_act2/bigtop.glb": 3188656,
+  "models/dark_carnival_act2/bigtop.glb": 3182848,
   "models/dark_carnival_act2/bridge_segment.glb": 203604,
   "models/dark_carnival_act2/cannon.glb": 1925844,
-  "models/dark_carnival_act2/ending_track.glb": 4889304,
+  "models/dark_carnival_act2/ending_track.glb": 4974000,
   "models/dark_carnival_act2/gear_010.glb": 355484,
   "models/dark_carnival_act2/gates.glb": 1092908,
   "models/dark_carnival_act2/funhouse.glb": 4154072,
@@ -329527,7 +329527,7 @@
    ]
   ],
   "models/dark_carnival_act2/bigtop.glb": [
-   3188656,
+   3182848,
    45.549,
    62.586,
    194.474,
@@ -329566,7 +329566,7 @@
    ]
   ],
   "models/dark_carnival_act2/ending_track.glb": [
-   4889304,
+   4974000,
    122.956,
    156.436,
    343.138,
@@ -355037,9 +355037,9 @@
   "models/dark_carnival_act2/arena.glb": 4296708,
   "models/dark_carnival_act2/bridge.glb": 751512,
   "models/dark_carnival_act2/bridge_segment.glb": 203604,
-  "models/dark_carnival_act2/bigtop.glb": 3188656,
+  "models/dark_carnival_act2/bigtop.glb": 3182848,
   "models/dark_carnival_act2/cannon.glb": 1925844,
-  "models/dark_carnival_act2/ending_track.glb": 4889304,
+  "models/dark_carnival_act2/ending_track.glb": 4974000,
   "models/dark_carnival_act2/gates.glb": 1092908,
   "models/dark_carnival_act2/funhouse.glb": 4154072,
   "models/dark_carnival_act2/gear_010.glb": 355484,

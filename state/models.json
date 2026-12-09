@@ -1,5 +1,5 @@
 {
- "manifest": "5728774557638329713",
+ "manifest": "6527030760799115798",
  "models": {
   "models/heroes/antimage/antimage_weapon.vmdl": {
    "hash": "f1fb0cb6",
@@ -241038,16 +241038,15 @@
    "flex": false
   },
   "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_bricks_chrono.vmdl": {
-   "hash": "bf430a26",
+   "hash": "add17ee3",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/default/default_mask_tga_4528a0a9.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/items/faceless_void/faceless_void_arcana/debut/models/destroyed/materials/fv_arcana_noise_02_png_42b94399.vtex_c",
     "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_bricks_chrono.vmdl_c",
@@ -249325,15 +249324,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_lft_001b.vmdl": {
-   "hash": "bec34083",
+   "hash": "c8eabf76",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_lft_001b.vmdl_c"
    ],
@@ -249353,15 +249351,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_rt_001b.vmdl": {
-   "hash": "a4edca5c",
+   "hash": "d2c435a9",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_rt_001b.vmdl_c"
    ],
@@ -249381,15 +249378,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_sngl_002a.vmdl": {
-   "hash": "e95a5d05",
+   "hash": "ad93d159",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_sngl_002a.vmdl_c"
    ],
@@ -249495,11 +249491,10 @@
    "flex": false
   },
   "models/props_structures/stair_block003.vmdl": {
-   "hash": "1b87f9cc",
+   "hash": "bfb2bdb3",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/stair_block003.vmdl_c"
    ],
@@ -249593,11 +249588,10 @@
    "flex": false
   },
   "models/props_structures/stone_block007.vmdl": {
-   "hash": "8b27d7fa",
+   "hash": "6fa7c59c",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/stone_block007.vmdl_c"
    ],
@@ -260287,11 +260281,10 @@
    "flex": true
   },
   "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_rocks1.vmdl": {
-   "hash": "809717b2",
+   "hash": "a7eb68d3",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_rocks1.vmdl_c"
    ],
@@ -260367,17 +260360,16 @@
    "flex": false
   },
   "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_stairs.vmdl": {
-   "hash": "e622237",
+   "hash": "6d170200",
    "deps": [
     "maps/journey_assets/props/walls_384/wall_miscdetails_normal_psd_bf68eeac.vtex_c",
     "maps/journey_assets/props/walls_384/wall_miscdetails_refl_psd_59f9b86f.vtex_c",
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "materials/models/props_teams/logo_plate_round_00.vmat_c",
     "materials/models/props_teams/logo_plate_round_00_color_psd_b196dd43.vtex_c",
@@ -268465,15 +268457,14 @@
    "flex": false
   },
   "models/props_structures/ramp_ext_lft_001a.vmdl": {
-   "hash": "65836927",
+   "hash": "13aa96d2",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_ext_lft_001a.vmdl_c"
    ],
@@ -268495,15 +268486,14 @@
    "flex": false
   },
   "models/props_structures/ramp_ext_rt_002b.vmdl": {
-   "hash": "405c1d33",
+   "hash": "f1fd0a64",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_ext_rt_002b.vmdl_c"
    ],
@@ -268533,15 +268523,14 @@
    "flex": false
   },
   "models/props_structures/ramp_int_lft_001a.vmdl": {
-   "hash": "484887f2",
+   "hash": "3e617807",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_int_lft_001a.vmdl_c"
    ],
@@ -268549,15 +268538,14 @@
    "flex": false
   },
   "models/props_structures/ramp_int_rt_001a.vmdl": {
-   "hash": "59ea59cd",
+   "hash": "e84b4e9a",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_int_rt_001a.vmdl_c"
    ],
@@ -268622,15 +268610,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_lft_wet_001.vmdl": {
-   "hash": "c3acd7fb",
+   "hash": "bc385603",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_1b4521dc.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_7f15b1b2.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "materials/models/props_structures/temple_stairs_wet001.vmat_c",
     "models/props_structures/ramp_wall_lft_wet_001.vmdl_c"
@@ -268651,15 +268638,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_rt_wet_001.vmdl": {
-   "hash": "92447a45",
+   "hash": "6cc83909",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_1b4521dc.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_7f15b1b2.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "materials/models/props_structures/temple_stairs_wet001.vmat_c",
     "models/props_structures/ramp_wall_rt_wet_001.vmdl_c"
@@ -268668,15 +268654,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_wet_lft_001a.vmdl": {
-   "hash": "6866d32d",
+   "hash": "db7f3d82",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_1b4521dc.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_7f15b1b2.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "materials/models/props_structures/temple_stairs_wet001.vmat_c",
     "models/props_structures/ramp_wall_wet_lft_001a.vmdl_c"
@@ -287517,15 +287502,14 @@
    "flex": false
   },
   "models/props_structures/ramp_ext_rt_001a.vmdl": {
-   "hash": "3862be32",
+   "hash": "cddcdb72",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_ext_rt_001a.vmdl_c"
    ],
@@ -287570,15 +287554,14 @@
    "flex": false
   },
   "models/props_structures/ramp_int_lft_002a.vmdl": {
-   "hash": "637169c5",
+   "hash": "15589630",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_int_lft_002a.vmdl_c"
    ],
@@ -287586,15 +287569,14 @@
    "flex": false
   },
   "models/props_structures/ramp_int_rt_002a.vmdl": {
-   "hash": "69c8dbe8",
+   "hash": "9c76bea8",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_int_rt_002a.vmdl_c"
    ],
@@ -287650,15 +287632,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_lft_002a.vmdl": {
-   "hash": "fdce7463",
+   "hash": "306f5b0f",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_lft_002a.vmdl_c"
    ],
@@ -287680,15 +287661,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_rt_002a.vmdl": {
-   "hash": "99c6d03a",
+   "hash": "6c78b57a",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_rt_002a.vmdl_c"
    ],
@@ -287782,11 +287762,10 @@
    "flex": false
   },
   "models/props_structures/stair_block001.vmdl": {
-   "hash": "1ea5288b",
+   "hash": "ba906cf4",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/stair_block001.vmdl_c"
    ],
@@ -306726,15 +306705,14 @@
    "flex": false
   },
   "models/props_structures/ramp_ext_lft_002a.vmdl": {
-   "hash": "438d1cd1",
+   "hash": "35a4e324",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_ext_lft_002a.vmdl_c"
    ],
@@ -306742,15 +306720,14 @@
    "flex": false
   },
   "models/props_structures/ramp_ext_rt_002a.vmdl": {
-   "hash": "d399d63b",
+   "hash": "2627b37b",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_ext_rt_002a.vmdl_c"
    ],
@@ -306853,15 +306830,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_lft_001a.vmdl": {
-   "hash": "affae767",
+   "hash": "d9d31892",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_lft_001a.vmdl_c"
    ],
@@ -306869,15 +306845,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_lft_002b.vmdl": {
-   "hash": "74b95c1f",
+   "hash": "b9187373",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_lft_002b.vmdl_c"
    ],
@@ -306885,15 +306860,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_rt_001a.vmdl": {
-   "hash": "3f97d869",
+   "hash": "49be279c",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_rt_001a.vmdl_c"
    ],
@@ -306901,15 +306875,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_rt_002b.vmdl": {
-   "hash": "c2b4511e",
+   "hash": "b49daeeb",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_rt_002b.vmdl_c"
    ],
@@ -306917,15 +306890,14 @@
    "flex": false
   },
   "models/props_structures/ramp_wall_sngl_001a.vmdl": {
-   "hash": "68413658",
+   "hash": "a5e01934",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs001.vmat_c",
     "materials/models/props_structures/temple_stairs001_color_psd_2cbf7888.vtex_c",
     "materials/models/props_structures/temple_stairs001_normal_psd_10ed077b.vtex_c",
     "materials/models/props_structures/temple_stairs001_refl_psd_b618931b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/ramp_wall_sngl_001a.vmdl_c"
    ],
@@ -307034,11 +307006,10 @@
    "flex": false
   },
   "models/props_structures/stair_block002.vmdl": {
-   "hash": "b7fd530a",
+   "hash": "13c81775",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/stair_block002.vmdl_c"
    ],
@@ -307118,11 +307089,10 @@
    "flex": false
   },
   "models/props_structures/stone_block004.vmdl": {
-   "hash": "61253f7d",
+   "hash": "c5107b02",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/stone_block004.vmdl_c"
    ],
@@ -307130,11 +307100,10 @@
    "flex": false
   },
   "models/props_structures/stone_block006.vmdl": {
-   "hash": "260a8ab7",
+   "hash": "c28a98d1",
    "deps": [
-    "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001.vmat_c",
-    "materials/models/props_structures/temple_stairs_blocks001_color_psd_f5cd9411.vtex_c",
+    "materials/models/props_structures/temple_stairs_blocks001_color_psd_2e84642b.vtex_c",
     "materials/models/props_structures/temple_stairs_blocks001_normal_psd_af07c4b9.vtex_c",
     "models/props_structures/stone_block006.vmdl_c"
    ],
@@ -322084,9 +322053,9 @@
   "models/vr/auto_chap_model.vmdl": 3089894414,
   "models/vr/helper_safearea.vmdl": 256071397
  },
- "dynamicMaterials": "72908728",
+ "dynamicMaterials": "bd62ffe9",
  "cubeMaps": {
-  "materials": "72908728",
+  "materials": "bd62ffe9",
   "files": [
    "maps/backgrounds/models/frontpage_nemestice_device/materials/metal_soft_cube_png_2a6b5c2.vtex_c",
    "maps/cavern_assets/models/crystals/bismuth_cube_psd_d6268c86.vtex_c",

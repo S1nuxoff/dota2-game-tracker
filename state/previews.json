@@ -7400,16 +7400,16 @@
   "models/items/faceless_void/faceless_void_arcana/debut/models/destroyed/fv_arcana_fg_debris.glb": 3154172,
   "models/items/faceless_void/faceless_void_arcana/debut/models/foliage/fv_arcana_grass_normal.glb": 585268,
   "models/items/faceless_void/faceless_void_arcana/debut/models/foliage/fv_arcana_tiny_tree.glb": 1092620,
-  "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_rocks1.glb": 703892,
+  "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_rocks1.glb": 757988,
   "models/items/faceless_void/faceless_void_arcana/debut/models/foliage/fv_arcana_tree_02.glb": 8014924,
   "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_tree2.glb": 2575004,
   "models/items/faceless_void/faceless_void_arcana/debut/models/fv_arcana_tentacle_debut.glb": 7856120,
   "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_ground.glb": 10902468,
-  "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_bricks_chrono.glb": 2625372,
+  "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_bricks_chrono.glb": 2679348,
   "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_wall_chrono_rubble.glb": 1071140,
   "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_wall_chrono.glb": 1070692,
   "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_wall_normal.glb": 1111204,
-  "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_stairs.glb": 4281800,
+  "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_stairs.glb": 4335716,
   "models/items/faceless_void/faceless_void_arcana/debut/models/foliage/fv_arcana_trees_bg_normal.glb": 21410036,
   "models/items/faceless_void/faceless_void_arcana/debut/models/foliage/fv_arcana_trees_fg_normal.glb": 27326752,
   "models/items/faceless_void/faceless_void_arcana/faceless_void_arcana_chrono_sphere_fx.glb": 70024,
@@ -17710,17 +17710,17 @@
   "models/props_structures/ramp_ext_cntr_wtr_000b.glb": 755924,
   "models/props_structures/ramp_ext_cntr_wtr_000c.glb": 756044,
   "models/props_structures/ramp_ext_lft_000a.glb": 974632,
-  "models/props_structures/ramp_ext_lft_001a.glb": 1569808,
+  "models/props_structures/ramp_ext_lft_001a.glb": 1623840,
   "models/props_structures/ramp_ext_lft_001a_snow.glb": 742348,
   "models/props_structures/ramp_ext_lft_45_000a.glb": 974656,
   "models/props_structures/ramp_ext_rt_000a.glb": 971340,
-  "models/props_structures/ramp_ext_lft_002a.glb": 1569808,
-  "models/props_structures/ramp_ext_rt_001a.glb": 1569808,
+  "models/props_structures/ramp_ext_lft_002a.glb": 1623840,
+  "models/props_structures/ramp_ext_rt_001a.glb": 1623836,
   "models/props_structures/ramp_ext_rt_002a_snow.glb": 746616,
-  "models/props_structures/ramp_ext_rt_002a.glb": 1569808,
+  "models/props_structures/ramp_ext_rt_002a.glb": 1623836,
   "models/props_structures/ramp_ext_rt_45_000a.glb": 971364,
   "models/props_structures/ramp_int_cntr_000a.glb": 513328,
-  "models/props_structures/ramp_ext_rt_002b.glb": 1569808,
+  "models/props_structures/ramp_ext_rt_002b.glb": 1623836,
   "models/props_structures/ramp_int_cntr_000b.glb": 508052,
   "models/props_structures/ramp_int_cntr_000c.glb": 507836,
   "models/props_structures/ramp_int_cntr_001a.glb": 962572,
@@ -17730,12 +17730,12 @@
   "models/props_structures/ramp_int_cntr_wtr_000b.glb": 762252,
   "models/props_structures/ramp_int_cntr_wtr_000c.glb": 765164,
   "models/props_structures/ramp_int_lft_000a.glb": 975716,
-  "models/props_structures/ramp_int_lft_002a.glb": 1569812,
-  "models/props_structures/ramp_int_lft_001a.glb": 1569812,
+  "models/props_structures/ramp_int_lft_002a.glb": 1623840,
+  "models/props_structures/ramp_int_lft_001a.glb": 1623840,
   "models/props_structures/ramp_int_lft_45_000a.glb": 975732,
   "models/props_structures/ramp_int_rt_000a.glb": 973160,
-  "models/props_structures/ramp_int_rt_001a.glb": 1569804,
-  "models/props_structures/ramp_int_rt_002a.glb": 1569804,
+  "models/props_structures/ramp_int_rt_001a.glb": 1623836,
+  "models/props_structures/ramp_int_rt_002a.glb": 1623836,
   "models/props_structures/ramp_int_rt_45_000a.glb": 973176,
   "models/props_structures/ramp_mod_blocks000b.glb": 498496,
   "models/props_structures/ramp_mod_blocks000a.glb": 501460,
@@ -17752,25 +17752,25 @@
   "models/props_structures/ramp_wall_lft_000a.glb": 996528,
   "models/props_structures/ramp_wall_cntr_wtr_000a.glb": 776396,
   "models/props_structures/ramp_wall_cntr_wtr_000b.glb": 762408,
-  "models/props_structures/ramp_wall_lft_001a.glb": 1628668,
-  "models/props_structures/ramp_wall_lft_001b.glb": 1577092,
+  "models/props_structures/ramp_wall_lft_001a.glb": 1682696,
+  "models/props_structures/ramp_wall_lft_001b.glb": 1631120,
   "models/props_structures/ramp_wall_lft_001b_snow.glb": 744848,
-  "models/props_structures/ramp_wall_lft_002a.glb": 1628668,
+  "models/props_structures/ramp_wall_lft_002a.glb": 1682696,
   "models/props_structures/ramp_wall_lft_002b_snow.glb": 747160,
-  "models/props_structures/ramp_wall_lft_002b.glb": 1577088,
-  "models/props_structures/ramp_wall_lft_wet_001.glb": 1759356,
-  "models/props_structures/ramp_wall_rt_001a.glb": 1620476,
+  "models/props_structures/ramp_wall_lft_002b.glb": 1631120,
+  "models/props_structures/ramp_wall_lft_wet_001.glb": 1813388,
+  "models/props_structures/ramp_wall_rt_001a.glb": 1674508,
   "models/props_structures/ramp_wall_rt_000a.glb": 1002600,
-  "models/props_structures/ramp_wall_rt_001b.glb": 1589196,
+  "models/props_structures/ramp_wall_rt_001b.glb": 1643228,
   "models/props_structures/ramp_wall_rt_001b_snow.glb": 740692,
-  "models/props_structures/ramp_wall_rt_002a.glb": 1620476,
-  "models/props_structures/ramp_wall_rt_002b.glb": 1589196,
+  "models/props_structures/ramp_wall_rt_002a.glb": 1674508,
+  "models/props_structures/ramp_wall_rt_002b.glb": 1643224,
   "models/props_structures/ramp_wall_rt_002b_snow.glb": 746856,
   "models/props_structures/ramp_wall_sngl_000a.glb": 1020164,
-  "models/props_structures/ramp_wall_rt_wet_001.glb": 1771464,
-  "models/props_structures/ramp_wall_sngl_001a.glb": 1673624,
-  "models/props_structures/ramp_wall_sngl_002a.glb": 1673624,
-  "models/props_structures/ramp_wall_wet_lft_001a.glb": 1810936,
+  "models/props_structures/ramp_wall_rt_wet_001.glb": 1825496,
+  "models/props_structures/ramp_wall_sngl_001a.glb": 1727652,
+  "models/props_structures/ramp_wall_sngl_002a.glb": 1727652,
+  "models/props_structures/ramp_wall_wet_lft_001a.glb": 1864968,
   "models/props_structures/river_right001.glb": 564260,
   "models/props_structures/rock_statue001.glb": 690688,
   "models/props_structures/rooster.glb": 908916,
@@ -17799,9 +17799,9 @@
   "models/props_structures/sideshop_radiant002.glb": 2017680,
   "models/props_structures/sideshop_right001.glb": 2275616,
   "models/props_structures/sniper_hut.glb": 1459012,
-  "models/props_structures/stair_block001.glb": 584036,
-  "models/props_structures/stair_block002.glb": 595436,
-  "models/props_structures/stair_block003.glb": 600980,
+  "models/props_structures/stair_block001.glb": 638120,
+  "models/props_structures/stair_block002.glb": 649520,
+  "models/props_structures/stair_block003.glb": 655064,
   "models/props_structures/stair_blocks001.glb": 467500,
   "models/props_structures/spring_meteor/spring_meteor.glb": 9512988,
   "models/props_structures/stair_blocks002.glb": 464528,
@@ -17831,14 +17831,14 @@
   "models/props_structures/statue_eel001.glb": 847992,
   "models/props_structures/statue_serpent_wall001.glb": 1651016,
   "models/props_structures/statue_serpent_wall003.glb": 1468876,
-  "models/props_structures/stone_block004.glb": 692140,
+  "models/props_structures/stone_block004.glb": 746224,
   "models/props_structures/statue_serpent_wall002.glb": 1572832,
   "models/props_structures/stone_block005_snow.glb": 745868,
   "models/props_structures/stone_block004_snow.glb": 734400,
-  "models/props_structures/stone_block006.glb": 968232,
+  "models/props_structures/stone_block006.glb": 1022320,
   "models/props_structures/stone_block005.glb": 846648,
   "models/props_structures/stone_bridge01a.glb": 266872,
-  "models/props_structures/stone_block007.glb": 884760,
+  "models/props_structures/stone_block007.glb": 938848,
   "models/props_structures/stone_tentacle001.glb": 1120296,
   "models/props_structures/stone_guard_statue_001.glb": 2793984,
   "models/props_structures/stone_tentacle002.glb": 1120444,
@@ -144754,15 +144754,14 @@
    ]
   ],
   "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_bricks_chrono.glb": [
-   2625372,
+   2679348,
    4.506,
    9.256,
    4.795,
    4920,
    0,
    [
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9",
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
@@ -144812,7 +144811,7 @@
    ]
   ],
   "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_stairs.glb": [
-   4281800,
+   4335716,
    23.467,
    7.064,
    15.624,
@@ -144826,8 +144825,7 @@
     "logo_plate_round_00_color_psd_b196dd43",
     "wall_miscdetails_normal_psd_bf68eeac",
     "wall_miscdetails_refl_psd_59f9b86f",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9",
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
@@ -145390,15 +145388,14 @@
    ]
   ],
   "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_rocks1.glb": [
-   703892,
+   757988,
    2.359,
    6.176,
    1.68,
    1673,
    0,
    [
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -315489,7 +315486,7 @@
    ]
   ],
   "models/props_structures/ramp_ext_lft_001a.glb": [
-   1569808,
+   1623840,
    6.366,
    4.279,
    6.217,
@@ -315499,8 +315496,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -315571,7 +315567,7 @@
    ]
   ],
   "models/props_structures/ramp_ext_rt_002b.glb": [
-   1569808,
+   1623836,
    6.383,
    4.181,
    6.296,
@@ -315581,8 +315577,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -315644,7 +315639,7 @@
    ]
   ],
   "models/props_structures/ramp_ext_rt_001a.glb": [
-   1569808,
+   1623836,
    6.383,
    4.181,
    6.296,
@@ -315654,13 +315649,12 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
   "models/props_structures/ramp_ext_rt_002a.glb": [
-   1569808,
+   1623836,
    6.383,
    4.181,
    6.296,
@@ -315670,8 +315664,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -315726,7 +315719,7 @@
    ]
   ],
   "models/props_structures/ramp_int_lft_001a.glb": [
-   1569812,
+   1623840,
    6.366,
    4.279,
    6.519,
@@ -315736,8 +315729,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -315782,7 +315774,7 @@
    ]
   ],
   "models/props_structures/ramp_int_lft_002a.glb": [
-   1569812,
+   1623840,
    6.783,
    4.279,
    6.519,
@@ -315792,13 +315784,12 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
   "models/props_structures/ramp_ext_lft_002a.glb": [
-   1569808,
+   1623840,
    6.366,
    4.279,
    6.217,
@@ -315808,8 +315799,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -315864,7 +315854,7 @@
    ]
   ],
   "models/props_structures/ramp_int_rt_001a.glb": [
-   1569804,
+   1623836,
    6.316,
    4.279,
    6.586,
@@ -315874,8 +315864,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316045,7 +316034,7 @@
    ]
   ],
   "models/props_structures/ramp_int_rt_002a.glb": [
-   1569804,
+   1623836,
    6.783,
    4.279,
    6.586,
@@ -316055,13 +316044,12 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
   "models/props_structures/ramp_wall_lft_002b.glb": [
-   1577088,
+   1631120,
    7.079,
    4.148,
    3.619,
@@ -316071,13 +316059,12 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
   "models/props_structures/ramp_wall_lft_002a.glb": [
-   1628668,
+   1682696,
    7.284,
    4.148,
    7.076,
@@ -316087,8 +316074,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316107,7 +316093,7 @@
    ]
   ],
   "models/props_structures/ramp_wall_lft_001b.glb": [
-   1577092,
+   1631120,
    6.506,
    4.148,
    3.619,
@@ -316117,8 +316103,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316149,7 +316134,7 @@
    ]
   ],
   "models/props_structures/ramp_wall_lft_001a.glb": [
-   1628668,
+   1682696,
    6.675,
    4.148,
    7.076,
@@ -316159,13 +316144,12 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
   "models/props_structures/ramp_wall_rt_002a.glb": [
-   1620476,
+   1674508,
    6.95,
    4.241,
    6.905,
@@ -316175,13 +316159,12 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
   "models/props_structures/ramp_wall_rt_002b.glb": [
-   1589196,
+   1643224,
    6.95,
    4.241,
    3.571,
@@ -316191,13 +316174,12 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
   "models/props_structures/ramp_wall_rt_001b.glb": [
-   1589196,
+   1643228,
    6.499,
    4.241,
    3.571,
@@ -316207,13 +316189,12 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
   "models/props_structures/ramp_wall_lft_wet_001.glb": [
-   1759356,
+   1813388,
    6.506,
    4.148,
    3.619,
@@ -316224,13 +316205,12 @@
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_7f15b1b2",
     "temple_stairs001_refl_psd_1b4521dc",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
   "models/props_structures/ramp_wall_rt_001a.glb": [
-   1620476,
+   1674508,
    6.614,
    4.241,
    6.905,
@@ -316240,8 +316220,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316273,7 +316252,7 @@
    ]
   ],
   "models/props_structures/ramp_wall_rt_wet_001.glb": [
-   1771464,
+   1825496,
    6.499,
    4.241,
    3.571,
@@ -316284,8 +316263,7 @@
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_7f15b1b2",
     "temple_stairs001_refl_psd_1b4521dc",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316346,7 +316324,7 @@
    ]
   ],
   "models/props_structures/ramp_wall_wet_lft_001a.glb": [
-   1810936,
+   1864968,
    6.675,
    4.148,
    7.076,
@@ -316357,8 +316335,7 @@
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_7f15b1b2",
     "temple_stairs001_refl_psd_1b4521dc",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316415,7 +316392,7 @@
    ]
   ],
   "models/props_structures/ramp_wall_sngl_002a.glb": [
-   1673624,
+   1727652,
    7.145,
    4.241,
    7.105,
@@ -316425,8 +316402,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316444,7 +316420,7 @@
    ]
   ],
   "models/props_structures/ramp_wall_sngl_001a.glb": [
-   1673624,
+   1727652,
    6.535,
    4.241,
    7.105,
@@ -316454,8 +316430,7 @@
     "temple_stairs001_color_psd_2cbf7888",
     "temple_stairs001_normal_psd_10ed077b",
     "temple_stairs001_refl_psd_b618931b",
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316645,15 +316620,14 @@
    ]
   ],
   "models/props_structures/stair_block001.glb": [
-   584036,
+   638120,
    2.035,
    0.828,
    1.539,
    180,
    0,
    [
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316684,15 +316658,14 @@
    ]
   ],
   "models/props_structures/stair_block003.glb": [
-   600980,
+   655064,
    2.062,
    3.976,
    1.856,
    420,
    0,
    [
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -316762,15 +316735,14 @@
    ]
   ],
   "models/props_structures/stair_block002.glb": [
-   595436,
+   649520,
    2.453,
    2.962,
    1.54,
    382,
    0,
    [
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -317066,15 +317038,14 @@
    ]
   ],
   "models/props_structures/stone_block004.glb": [
-   692140,
+   746224,
    2.359,
    6.926,
    1.68,
    1724,
    0,
    [
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -317090,15 +317061,14 @@
    ]
   ],
   "models/props_structures/stone_block007.glb": [
-   884760,
+   938848,
    20.761,
    7.39,
    2.264,
    5712,
    0,
    [
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -317129,15 +317099,14 @@
    ]
   ],
   "models/props_structures/stone_block006.glb": [
-   968232,
+   1022320,
    20.761,
    7.39,
    23.632,
    6476,
    0,
    [
-    "temple_stairs_blocks001_color_psd_f5cd9411",
-    "default_fresnelwarprim_tga_d9279d65",
+    "temple_stairs_blocks001_color_psd_2e84642b",
     "temple_stairs_blocks001_normal_psd_af07c4b9"
    ]
   ],
@@ -343793,10 +343762,10 @@
   "models/items/faceless_void/faceless_void_arcana/debut/models/destroyed/fv_arcana_destroyed_tower.glb": 4914184,
   "models/items/faceless_void/faceless_void_arcana/debut/models/chrono_extra_ground.glb": 10903516,
   "models/items/faceless_void/faceless_void_arcana/debut/models/foliage/fv_arcana_tree_02.glb": 8014924,
-  "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_rocks1.glb": 703892,
+  "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_rocks1.glb": 757988,
   "models/items/faceless_void/faceless_void_arcana/debut/models/radiant_extra_tree2.glb": 2575004,
-  "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_bricks_chrono.glb": 2625372,
-  "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_stairs.glb": 4281800,
+  "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_bricks_chrono.glb": 2679348,
+  "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_stairs.glb": 4335716,
   "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_wall_chrono_rubble.glb": 1071140,
   "models/items/faceless_void/faceless_void_arcana/debut/models/structures/fv_arcana_wall_chrono.glb": 1070692,
   "models/items/faceless_void/faceless_void_arcana/debut/models/fv_arcana_tentacle_debut.glb": 7856120,
@@ -354102,18 +354071,18 @@
   "models/props_structures/ramp_ext_cntr_001b.glb": 973204,
   "models/props_structures/ramp_ext_cntr_wtr_000c.glb": 756044,
   "models/props_structures/ramp_ext_lft_000a.glb": 974632,
-  "models/props_structures/ramp_ext_lft_001a.glb": 1569808,
+  "models/props_structures/ramp_ext_lft_001a.glb": 1623840,
   "models/props_structures/ramp_ext_lft_001a_snow.glb": 742348,
-  "models/props_structures/ramp_ext_lft_002a.glb": 1569808,
+  "models/props_structures/ramp_ext_lft_002a.glb": 1623840,
   "models/props_structures/ramp_ext_lft_45_000a.glb": 974656,
   "models/props_structures/ramp_ext_rt_000a.glb": 971340,
   "models/props_structures/ramp_ext_rt_002a_snow.glb": 746616,
-  "models/props_structures/ramp_ext_rt_002a.glb": 1569808,
-  "models/props_structures/ramp_ext_rt_001a.glb": 1569808,
+  "models/props_structures/ramp_ext_rt_002a.glb": 1623836,
+  "models/props_structures/ramp_ext_rt_001a.glb": 1623836,
   "models/props_structures/ramp_ext_rt_45_000a.glb": 971364,
   "models/props_structures/ramp_int_cntr_000b.glb": 508052,
   "models/props_structures/ramp_int_cntr_000a.glb": 513328,
-  "models/props_structures/ramp_ext_rt_002b.glb": 1569808,
+  "models/props_structures/ramp_ext_rt_002b.glb": 1623836,
   "models/props_structures/ramp_int_cntr_000c.glb": 507836,
   "models/props_structures/ramp_int_cntr_001a.glb": 962572,
   "models/props_structures/ramp_int_cntr_001c.glb": 955756,
@@ -354124,13 +354093,13 @@
   "models/props_structures/ramp_int_lft_000a.glb": 975716,
   "models/props_structures/ramp_int_lft_45_000a.glb": 975732,
   "models/props_structures/ramp_int_rt_000a.glb": 973160,
-  "models/props_structures/ramp_int_lft_001a.glb": 1569812,
-  "models/props_structures/ramp_int_lft_002a.glb": 1569812,
+  "models/props_structures/ramp_int_lft_001a.glb": 1623840,
+  "models/props_structures/ramp_int_lft_002a.glb": 1623840,
   "models/props_structures/ramp_int_rt_45_000a.glb": 973176,
   "models/props_structures/ramp_mod_blocks000a.glb": 501460,
   "models/props_structures/ramp_mod_blocks000b.glb": 498496,
-  "models/props_structures/ramp_int_rt_002a.glb": 1569804,
-  "models/props_structures/ramp_int_rt_001a.glb": 1569804,
+  "models/props_structures/ramp_int_rt_002a.glb": 1623836,
+  "models/props_structures/ramp_int_rt_001a.glb": 1623836,
   "models/props_structures/ramp_mod_urn000a.glb": 485724,
   "models/props_structures/ramp_mod_urn000b.glb": 502908,
   "models/props_structures/ramp_wall_cntr_000a.glb": 513856,
@@ -354145,25 +354114,25 @@
   "models/props_structures/ramp_wall_cntr_wtr_000c.glb": 765168,
   "models/props_structures/ramp_wall_lft_000a.glb": 996528,
   "models/props_structures/ramp_wall_lft_001b_snow.glb": 744848,
-  "models/props_structures/ramp_wall_lft_001b.glb": 1577092,
-  "models/props_structures/ramp_wall_lft_001a.glb": 1628668,
+  "models/props_structures/ramp_wall_lft_001b.glb": 1631120,
+  "models/props_structures/ramp_wall_lft_001a.glb": 1682696,
   "models/props_structures/ramp_wall_lft_002b_snow.glb": 747160,
-  "models/props_structures/ramp_wall_lft_002a.glb": 1628668,
-  "models/props_structures/ramp_wall_lft_002b.glb": 1577088,
+  "models/props_structures/ramp_wall_lft_002a.glb": 1682696,
+  "models/props_structures/ramp_wall_lft_002b.glb": 1631120,
   "models/props_structures/ramp_wall_rt_000a.glb": 1002600,
-  "models/props_structures/ramp_wall_lft_wet_001.glb": 1759356,
+  "models/props_structures/ramp_wall_lft_wet_001.glb": 1813388,
   "models/props_structures/ramp_wall_rt_001b_snow.glb": 740692,
-  "models/props_structures/ramp_wall_rt_001a.glb": 1620476,
-  "models/props_structures/ramp_wall_rt_001b.glb": 1589196,
-  "models/props_structures/ramp_wall_rt_002b.glb": 1589196,
-  "models/props_structures/ramp_wall_rt_002a.glb": 1620476,
+  "models/props_structures/ramp_wall_rt_001a.glb": 1674508,
+  "models/props_structures/ramp_wall_rt_001b.glb": 1643228,
+  "models/props_structures/ramp_wall_rt_002b.glb": 1643224,
+  "models/props_structures/ramp_wall_rt_002a.glb": 1674508,
   "models/props_structures/ramp_wall_rt_002b_snow.glb": 746856,
   "models/props_structures/ramp_wall_sngl_000a.glb": 1020164,
-  "models/props_structures/ramp_wall_rt_wet_001.glb": 1771464,
-  "models/props_structures/ramp_wall_wet_lft_001a.glb": 1810936,
-  "models/props_structures/ramp_wall_sngl_001a.glb": 1673624,
+  "models/props_structures/ramp_wall_rt_wet_001.glb": 1825496,
+  "models/props_structures/ramp_wall_wet_lft_001a.glb": 1864968,
+  "models/props_structures/ramp_wall_sngl_001a.glb": 1727652,
   "models/props_structures/river_right001.glb": 564260,
-  "models/props_structures/ramp_wall_sngl_002a.glb": 1673624,
+  "models/props_structures/ramp_wall_sngl_002a.glb": 1727652,
   "models/props_structures/rock_statue001.glb": 690688,
   "models/props_structures/rooster.glb": 908916,
   "models/props_structures/roots/radiant_meleebarracks_roots_01.glb": 818112,
@@ -354191,9 +354160,9 @@
   "models/props_structures/sideshop_radiant002.glb": 2017680,
   "models/props_structures/sideshop_right001.glb": 2275616,
   "models/props_structures/sniper_hut.glb": 1459012,
-  "models/props_structures/stair_block001.glb": 584036,
-  "models/props_structures/stair_block002.glb": 595436,
-  "models/props_structures/stair_block003.glb": 600980,
+  "models/props_structures/stair_block001.glb": 638120,
+  "models/props_structures/stair_block002.glb": 649520,
+  "models/props_structures/stair_block003.glb": 655064,
   "models/props_structures/stair_blocks001.glb": 467500,
   "models/props_structures/spring_meteor/spring_meteor.glb": 9512988,
   "models/props_structures/stair_blocks002.glb": 464528,
@@ -354222,7 +354191,7 @@
   "models/props_structures/statue_mystical001.glb": 963628,
   "models/props_structures/statue_serpent_wall001.glb": 1651016,
   "models/props_structures/statue_serpent_wall002.glb": 1572832,
-  "models/props_structures/stone_block004.glb": 692140,
+  "models/props_structures/stone_block004.glb": 746224,
   "models/props_structures/statue_serpent_wall003.glb": 1468876,
   "models/props_structures/stone_block004_snow.glb": 734400,
   "models/props_structures/ramp_ext_cntr_001a.glb": 962140,
@@ -354230,8 +354199,8 @@
   "models/props_structures/stone_block005_snow.glb": 745868,
   "models/props_structures/stone_block005.glb": 846648,
   "models/props_structures/stone_bridge01a.glb": 266872,
-  "models/props_structures/stone_block007.glb": 884760,
-  "models/props_structures/stone_block006.glb": 968232,
+  "models/props_structures/stone_block007.glb": 938848,
+  "models/props_structures/stone_block006.glb": 1022320,
   "models/props_structures/stone_guard_statue_001.glb": 2793984,
   "models/props_structures/stone_tentacle002.glb": 1120444,
   "models/props_structures/stone_tentacle001.glb": 1120296,

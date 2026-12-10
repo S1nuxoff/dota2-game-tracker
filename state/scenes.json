@@ -64207,8 +64207,8 @@
    }
   },
   "dota_carnival": {
-   "sha": "fbceace87e88b74caceb9ca23cce319fcfa9e8a1",
-   "size": 1076947752,
+   "sha": "edb716e279635a4d0637807b8a3208c1c63bd8b4",
+   "size": 1077313324,
    "info": {
     "light": {
      "color": [
@@ -65849,6 +65849,582 @@
    "size": 311509340,
    "info": {
     "usage": "standard"
+   }
+  },
+  "backgrounds/hero_showcase_bex": {
+   "sha": "62ee113b15b0ab1e70e0f70b4062e8cfafe713af",
+   "size": 128463488,
+   "info": {
+    "light": {
+     "color": [
+      1.92,
+      3.067,
+      3.16
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "ambient": [
+      [
+       0.122,
+       0.216,
+       0.384
+      ],
+      [
+       0.094,
+       0.094,
+       0.094
+      ],
+      [
+       0.094,
+       0.094,
+       0.094
+      ]
+     ]
+    },
+    "cameras": {
+     "herocamera": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 36
+     },
+     "herocamerafov": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 17
+     }
+    },
+    "camera": {
+     "name": "herocamera",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "fov": 36
+    },
+    "usage": "background",
+    "shown": true
+   }
+  },
+  "events/dark_carnival/aghanim_postgame": {
+   "sha": "587297095054f8ef0f06e3a2e6c5fc5d0b10b532",
+   "size": 12804692,
+   "info": {
+    "light": {
+     "color": [
+      1.5,
+      1.459,
+      1.365
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "ambient": [
+      [
+       0.478,
+       0.475,
+       0.549
+      ],
+      [
+       0.106,
+       0.169,
+       0.263
+      ],
+      [
+       0.094,
+       0.094,
+       0.094
+      ]
+     ]
+    },
+    "cameras": {
+     "aghanim_camera_postgame": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 30
+     }
+    },
+    "camera": {
+     "name": "aghanim_camera_postgame",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "fov": 30
+    },
+    "usage": "background",
+    "shown": true
+   }
+  },
+  "events/dark_carnival/dark_carnival_dashboard_act2_part2": {
+   "sha": "b7f6a8b2ce1d6f6c03ba6fc4e92838fa91cb757d",
+   "size": 34331808,
+   "info": {
+    "light": {
+     "color": [
+      2.525,
+      3.749,
+      4
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "ambient": [
+      [
+       0.427,
+       0.51,
+       0.753
+      ],
+      [
+       0.094,
+       0.094,
+       0.094
+      ],
+      [
+       0.094,
+       0.094,
+       0.094
+      ]
+     ]
+    },
+    "cameras": {
+     "versus_camera": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 20
+     },
+     "overview_camera": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 75
+     }
+    },
+    "camera": {
+     "name": "versus_camera",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "fov": 20
+    },
+    "usage": "background",
+    "fog": {
+     "color": [
+      0.059,
+      0.157,
+      0.157
+     ],
+     "start": 300,
+     "end": 10000,
+     "max": 1
+    }
+   }
+  },
+  "events/dark_carnival/dark_carnival_dashboard_act2_part2_background": {
+   "sha": "585fea1767c83f77f8985d169aeafb8cd378aacc",
+   "size": 34341100,
+   "info": {
+    "light": {
+     "color": [
+      2.525,
+      3.749,
+      4
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "ambient": [
+      [
+       0.427,
+       0.51,
+       0.753
+      ],
+      [
+       0.094,
+       0.094,
+       0.094
+      ],
+      [
+       0.094,
+       0.094,
+       0.094
+      ]
+     ]
+    },
+    "cameras": {
+     "versus_camera": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 20
+     },
+     "overview_camera": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 75
+     }
+    },
+    "camera": {
+     "name": "versus_camera",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "fov": 20
+    },
+    "usage": "background",
+    "shown": true,
+    "fog": {
+     "color": [
+      0.059,
+      0.157,
+      0.157
+     ],
+     "start": 300,
+     "end": 10000,
+     "max": 1
+    }
+   }
+  },
+  "events/dark_carnival/dark_carnival_dashboard_act2_part2_foreground": {
+   "sha": "14f1d44f1e48f90977ee963737d718e57a44f7ce",
+   "size": 28138056,
+   "info": {
+    "light": {
+     "color": [
+      2.576,
+      2.918,
+      2.988
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "ambient": [
+      [
+       0.502,
+       0.502,
+       0.502
+      ],
+      [
+       0.094,
+       0.094,
+       0.094
+      ],
+      [
+       0.094,
+       0.094,
+       0.094
+      ]
+     ]
+    },
+    "cameras": {
+     "versus_camera": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 20
+     }
+    },
+    "camera": {
+     "name": "versus_camera",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "fov": 20
+    },
+    "usage": "background",
+    "shown": true,
+    "fog": {
+     "color": [
+      0.059,
+      0.157,
+      0.157
+     ],
+     "start": 300,
+     "end": 10000,
+     "max": 1
+    }
+   }
+  },
+  "scenes/mvp/mvp_ti10_dire_bex": {
+   "sha": "a10c9a865c33bcf3df15a11248cc4bbe309aea96",
+   "size": 62453924,
+   "info": {
+    "light": {
+     "color": [
+      1.984,
+      1.71,
+      1.427
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "ambient": [
+      [
+       0.502,
+       0.502,
+       0.502
+      ],
+      [
+       0.024,
+       0.443,
+       0.467
+      ],
+      [
+       0.694,
+       0.565,
+       0.745
+      ]
+     ]
+    },
+    "cameras": {
+     "versus_camera": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 30
+     }
+    },
+    "camera": {
+     "name": "versus_camera",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "fov": 30
+    },
+    "usage": "background",
+    "fog": {
+     "color": [
+      0.369,
+      0.204,
+      0.306
+     ],
+     "start": 200,
+     "end": 2000,
+     "max": 0.5
+    },
+    "points": [
+     {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "color": [
+       2,
+       1.969,
+       1.89
+      ]
+     }
+    ]
+   }
+  },
+  "scenes/mvp/mvp_ti10_radiant_bex": {
+   "sha": "27aead1a22b2d0b23d3350757e7a110aa1215423",
+   "size": 47061384,
+   "info": {
+    "light": {
+     "color": [
+      2,
+      1.937,
+      1.686
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "ambient": [
+      [
+       0.502,
+       0.502,
+       0.502
+      ],
+      [
+       0.024,
+       0.443,
+       0.467
+      ],
+      [
+       0.769,
+       0.357,
+       0.067
+      ]
+     ]
+    },
+    "cameras": {
+     "versus_camera": {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "direction": [
+       0,
+       0,
+       1
+      ],
+      "fov": 30
+     }
+    },
+    "camera": {
+     "name": "versus_camera",
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "direction": [
+      0,
+      0,
+      1
+     ],
+     "fov": 30
+    },
+    "usage": "background",
+    "fog": {
+     "color": [
+      0.443,
+      0.627,
+      0.749
+     ],
+     "start": 200,
+     "end": 2000,
+     "max": 0.5
+    },
+    "points": [
+     {
+      "position": [
+       0,
+       0,
+       0
+      ],
+      "color": [
+       1.5,
+       1.476,
+       1.418
+      ]
+     }
+    ]
    }
   }
  }

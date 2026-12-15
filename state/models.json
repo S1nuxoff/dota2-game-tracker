@@ -1,5 +1,5 @@
 {
- "manifest": "4566409075218700296",
+ "manifest": "2269060018009603858",
  "models": {
   "models/heroes/antimage/antimage_weapon.vmdl": {
    "hash": "f1fb0cb6",
@@ -211686,13 +211686,19 @@
    "flex": false
   },
   "models/items/windrunner/windrunner_arcana/wr_arcana_base.vmdl": {
-   "hash": "8395e6ad",
+   "hash": "d126b886",
    "deps": [
     "materials/default/default_detail2_tga_70788555.vtex_c",
     "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
     "materials/default/default_normal_tga_7652cb.vtex_c",
     "materials/dev/two_channel_noise_psd_93f8d443.vtex_c",
     "materials/models/heroes/antimage_female/anti_mage_female_cube_psd_9e9ebdbb.vtex_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/windranger_arcana_head_dark_carnival.vmat_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/windranger_arcana_head_dark_carnival_color_psd_56956276.vtex_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/windranger_arcana_head_dark_carnival_vmat_g_tcubemapseparatemask_2a5a2fce.vtex_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/windranger_arcana_head_style1_dark_carnival.vmat_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/windranger_arcana_head_style1_dark_carnival_color_psd_e0617750.vtex_c",
+    "materials/models/items/windrunner/windranger_dark_carnival/windranger_arcana_head_style1_dark_carnival_vmat_g_tcubemapseparatemask_2a5a2fce.vtex_c",
     "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_base.vmat_c",
     "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_base_color_psd_46fd4962.vtex_c",
     "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_base_detailmask_psd_4f554468.vtex_c",
@@ -211700,6 +211706,8 @@
     "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_base_specmask_psd_cd8eb5b5.vtex_c",
     "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_base_style1.vmat_c",
     "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_base_style1_color_psd_e8ce9443.vtex_c",
+    "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_dc_head_selfillummask_psd_fabce1ea.vtex_c",
+    "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_dc_head_style1_selfillummask_psd_42b82e69.vtex_c",
     "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_detail_psd_aead5740.vtex_c",
     "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_diffusewarp_psd_69aea3f5.vtex_c",
     "materials/models/items/windrunner/windrunner_arcana/windranger_arcana_eye_shadow.vmat_c",
@@ -323325,9 +323333,9 @@
   "models/vr/auto_chap_model.vmdl": 3089894414,
   "models/vr/helper_safearea.vmdl": 256071397
  },
- "dynamicMaterials": "eb6a83c2",
+ "dynamicMaterials": "15b56adb",
  "cubeMaps": {
-  "materials": "eb6a83c2",
+  "materials": "15b56adb",
   "files": [
    "maps/backgrounds/models/frontpage_nemestice_device/materials/metal_soft_cube_png_2a6b5c2.vtex_c",
    "maps/cavern_assets/models/crystals/bismuth_cube_psd_d6268c86.vtex_c",

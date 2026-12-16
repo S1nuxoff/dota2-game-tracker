@@ -15439,7 +15439,7 @@
   "models/items/windrunner/windrunner_arcana/wr_arcana_cape.glb": 28132600,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_background.glb": 496732,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_camera_modeleditor.glb": 268276,
-  "models/items/windrunner/windrunner_arcana/wr_arcana_base.glb": 61515440,
+  "models/items/windrunner/windrunner_arcana/wr_arcana_base.glb": 60487224,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut.glb": 46085888,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_cyclone.glb": 2425616,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_dirt_patch_1_medium_mossy.glb": 5380920,
@@ -283260,7 +283260,7 @@
    []
   ],
   "models/items/windrunner/windrunner_arcana/wr_arcana_base.glb": [
-   61515440,
+   60487224,
    2.321,
    3.926,
    0.765,
@@ -352984,7 +352984,7 @@
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_cyclone.glb": 2425616,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_leaves.glb": 93348,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_legscroll.glb": 1701188,
-  "models/items/windrunner/windrunner_arcana/wr_arcana_base.glb": 61515440,
+  "models/items/windrunner/windrunner_arcana/wr_arcana_base.glb": 60487224,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_dirt_patch_1_medium_mossy.glb": 5380920,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_tree_oakstatic_01.glb": 767076,
   "models/items/windrunner/windrunner_arcana/wr_arcana_debut_tree.glb": 3703784,

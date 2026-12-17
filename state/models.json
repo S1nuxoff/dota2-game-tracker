@@ -1,5 +1,5 @@
 {
- "manifest": "6993868881908636318",
+ "manifest": "8198175470253048594",
  "models": {
   "models/heroes/antimage/antimage_weapon.vmdl": {
    "hash": "f1fb0cb6",
@@ -317703,12 +317703,13 @@
    "flex": false
   },
   "models/items/ringmaster/cogliacci/cursed_cogliacci_armor.vmdl": {
-   "hash": "20ef2f48",
+   "hash": "49f29c38",
    "deps": [
     "materials/default/default_detail2_tga_70788555.vtex_c",
     "materials/dev/two_channel_noise_psd_93f8d443.vtex_c",
     "materials/models/cubemaps/glossy_blue_cube_tga_bee8895f.vtex_c",
     "materials/models/cubemaps/glossy_white_cube_tga_465f4d4.vtex_c",
+    "materials/models/cubemaps/techies_metal_cube_tga_12f60802.vtex_c",
     "materials/models/heroes/elder_titan/elder_titan_motion_detail_psd_7fe1f23d.vtex_c",
     "materials/models/heroes/keeper_of_the_light/keeper_electric_detail_psd_cab1821d.vtex_c",
     "materials/models/heroes/morphling/morphling_colorwarp3d_z002_tga_ab7312a.vtex_c",
@@ -317718,6 +317719,12 @@
     "materials/models/heroes/queenofpain/queenofpain_fresnelwarprim_tga_69cde192.vtex_c",
     "materials/models/heroes/shadow_fiend/shadow_fiend_detail_psd_3476d216.vtex_c",
     "materials/models/items/gyrocopter/gyrocopter_dark_carnival/gyrocopter_dark_carnival_ride/head/glossy_single_cube_psd_6dd6b575.vtex_c",
+    "materials/models/items/ringmaster/cogliacci/cogliacci_internals.vmat_c",
+    "materials/models/items/ringmaster/cogliacci/cogliacci_internals_color_psd_fd990bed.vtex_c",
+    "materials/models/items/ringmaster/cogliacci/cogliacci_internals_diffusewarp_psd_6078720.vtex_c",
+    "materials/models/items/ringmaster/cogliacci/cogliacci_internals_metalnessmask_psd_b17ef9b.vtex_c",
+    "materials/models/items/ringmaster/cogliacci/cogliacci_internals_normal_psd_51a046b6.vtex_c",
+    "materials/models/items/ringmaster/cogliacci/cogliacci_internals_specmask_psd_12d34905.vtex_c",
     "materials/models/items/ringmaster/cogliacci/cursed/cursed_cogliacci_armor.vmat_c",
     "materials/models/items/ringmaster/cogliacci/cursed/cursed_cogliacci_armor_color_psd_9d2682d2.vtex_c",
     "materials/models/items/ringmaster/cogliacci/cursed/cursed_cogliacci_armor_detail_psd_dce640ce.vtex_c",
@@ -317760,6 +317767,12 @@
     "materials/models/items/ringmaster/cogliacci/cursed/cursed_cogliacci_runes_trans_psd_686dbd78.vtex_c",
     "materials/models/items/ringmaster/cogliacci/cursed/cursed_cogliacci_runes_vmat_g_twindmask_e19d54c9.vtex_c",
     "materials/models/items/ringmaster/cogliacci/cursed/cursed_cogliacci_specwarp_psd_6dc785d2.vtex_c",
+    "materials/models/props_carnival/carnival_ball/carnival_ball_blue.vmat_c",
+    "materials/models/props_carnival/carnival_ball/carnival_ball_blue_color_psd_45e45ab1.vtex_c",
+    "materials/models/props_carnival/carnival_ball/carnival_ball_blue_vmat_g_tnormal_5a28bd86.vtex_c",
+    "materials/models/props_carnival/carnival_ball/carnival_ball_refl_png_6e5a7952.vtex_c",
+    "models/items/ringmaster/cogliacci/cogliacci_prop_ball.vmdl_c",
+    "models/items/ringmaster/cogliacci/cogliacci_vo_guts_sim.vmdl_c",
     "models/items/ringmaster/cogliacci/cursed_cogliacci_armor.vmdl_c"
    ],
    "cloth": true,

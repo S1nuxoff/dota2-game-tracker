@@ -18649,7 +18649,7 @@
   "models/creeps/omniknight_golem/omniknight_golem.glb": 18262580,
   "models/gameplay/stone_of_recall.glb": 322652,
   "models/heroes/omniknight/golem/omniknight_golem.glb": 18262580,
-  "models/heroes/ringmaster/dark_carnival_rm_box.glb": 10345900,
+  "models/heroes/ringmaster/dark_carnival_rm_box.glb": 9032244,
   "particles/items5_fx/caduceus_wings.glb": 2119272,
   "materials/models/props_carnival/carnival_star5/carnival_star5.glb": 241112,
   "materials/models/props_carnival/carnival_star4/carnival_star4.glb": 219548,
@@ -329145,7 +329145,7 @@
    ]
   ],
   "models/heroes/ringmaster/dark_carnival_rm_box.glb": [
-   10345900,
+   9032244,
    2.26,
    5.997,
    4.123,
@@ -356160,7 +356160,7 @@
   "models/creeps/omniknight_golem/omniknight_golem.glb": 18262580,
   "models/gameplay/stone_of_recall.glb": 322652,
   "models/heroes/omniknight/golem/omniknight_golem.glb": 18262580,
-  "models/heroes/ringmaster/dark_carnival_rm_box.glb": 10345900,
+  "models/heroes/ringmaster/dark_carnival_rm_box.glb": 9032244,
   "particles/items5_fx/caduceus_wings.glb": 2119272,
   "materials/models/props_carnival/carnival_radiant_fountain/carnival_lionstatue/carnival_lionstatue.glb": 1132328,
   "materials/models/props_carnival/carnival_star4/carnival_star4.glb": 219548,

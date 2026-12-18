@@ -1,5 +1,5 @@
 {
- "manifest": "8198175470253048594",
+ "manifest": "869974345932786049",
  "models": {
   "models/heroes/antimage/antimage_weapon.vmdl": {
    "hash": "f1fb0cb6",
@@ -310186,10 +310186,12 @@
    "flex": true
   },
   "models/heroes/ringmaster/dark_carnival_rm_box.vmdl": {
-   "hash": "747d3de4",
+   "hash": "c227b7e0",
    "deps": [
     "materials/default/default_detail2_tga_70788555.vtex_c",
     "materials/models/courier/ram/cube_ram_dark_gold_cube_psd_af10d4bb.vtex_c",
+    "materials/models/courier/ram/cube_ram_jade_cube_tga_9fdc90d.vtex_c",
+    "materials/models/cubemaps/cube_metal_grey_cube_tga_3e998d35.vtex_c",
     "materials/models/heroes/oracle/oracle_diffusewarp_psd_70e051d5.vtex_c",
     "materials/models/heroes/queenofpain/queenofpain_fresnelwarprim_tga_69cde192.vtex_c",
     "materials/models/heroes/ringmaster/knifewheel/ringmaster_dagger.vmat_c",
@@ -310200,12 +310202,15 @@
     "materials/models/heroes/ringmaster/knifewheel/ringmaster_dagger_vmat_g_tdetail2_8149ba91.vtex_c",
     "materials/models/heroes/ringmaster/ringmaster_box_color_green_psd_e5cbcba6.vtex_c",
     "materials/models/heroes/ringmaster/ringmaster_box_color_psd_71febc82.vtex_c",
+    "materials/models/heroes/ringmaster/ringmaster_box_color_purple_psd_f8a8f6ca.vtex_c",
     "materials/models/heroes/ringmaster/ringmaster_box_normal_psd_2df8d1cf.vtex_c",
     "materials/models/heroes/ringmaster/ringmaster_box_specmask_psd_550b0f00.vtex_c",
     "materials/models/heroes/ringmaster/ringmaster_cube_psd_ec9f7018.vtex_c",
     "materials/models/heroes/ringmaster/ringmaster_darkcarnival_box.vmat_c",
     "materials/models/heroes/ringmaster/ringmaster_darkcarnival_box_green.vmat_c",
     "materials/models/heroes/ringmaster/ringmaster_darkcarnival_box_metalnessmask_psd_321c9076.vtex_c",
+    "materials/models/heroes/ringmaster/ringmaster_darkcarnival_box_metalnessmask_psd_647a0848.vtex_c",
+    "materials/models/heroes/ringmaster/ringmaster_darkcarnival_box_purple.vmat_c",
     "materials/models/heroes/witchdoctor/witchdoctor_lightwarp_fresnelwarpspec_tga_6120298c.vtex_c",
     "models/heroes/ringmaster/dark_carnival_rm_box.vmdl_c"
    ],
@@ -323346,9 +323351,9 @@
   "models/vr/auto_chap_model.vmdl": 3089894414,
   "models/vr/helper_safearea.vmdl": 256071397
  },
- "dynamicMaterials": "15b56adb",
+ "dynamicMaterials": "71e68746",
  "cubeMaps": {
-  "materials": "15b56adb",
+  "materials": "71e68746",
   "files": [
    "maps/backgrounds/models/frontpage_nemestice_device/materials/metal_soft_cube_png_2a6b5c2.vtex_c",
    "maps/cavern_assets/models/crystals/bismuth_cube_psd_d6268c86.vtex_c",

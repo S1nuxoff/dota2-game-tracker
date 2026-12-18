@@ -19132,7 +19132,7 @@
   "models/items/ringmaster/cogliacci/cogliacci_wheel_decoy.glb": 3529068,
   "models/items/ringmaster/cogliacci/cogliacci_weapon.glb": 32428076,
   "models/items/ringmaster/cogliacci/cursed_cogliacci_belt.glb": 45191472,
-  "models/items/ringmaster/cogliacci/cursed_cogliacci_armor.glb": 100358156,
+  "models/items/ringmaster/cogliacci/cursed_cogliacci_armor.glb": 102235044,
   "models/items/ringmaster/cogliacci/cursed_cogliacci_base.glb": 120898140,
   "models/items/ringmaster/cogliacci/cursed_cogliacci_head.glb": 41679180,
   "models/items/ringmaster/cogliacci/cursed/cursed_cogliacci_geo.glb": 134649168,
@@ -337298,12 +337298,12 @@
    ]
   ],
   "models/items/ringmaster/cogliacci/cursed_cogliacci_armor.glb": [
-   100358156,
+   102235044,
    3.563,
    4.475,
    3.301,
    51334,
-   3,
+   10,
    [
     "cursed_cogliacci_eyeball_color_psd_263a93a0",
     "glossy_white_cube_tga_465f4d4",
@@ -356642,7 +356642,7 @@
   "models/heroes/bex/witch.glb": 63439464,
   "models/items/ringmaster/cogliacci/cogliacci_wheel_decoy.glb": 3529068,
   "models/items/ringmaster/cogliacci/cogliacci_weapon.glb": 32428076,
-  "models/items/ringmaster/cogliacci/cursed_cogliacci_armor.glb": 100358156,
+  "models/items/ringmaster/cogliacci/cursed_cogliacci_armor.glb": 102235044,
   "models/items/ringmaster/cogliacci/cursed_cogliacci_base.glb": 120898140,
   "models/items/ringmaster/cogliacci/cursed_cogliacci_belt.glb": 45191472,
   "models/items/ringmaster/cogliacci/cursed_cogliacci_head.glb": 41679180,

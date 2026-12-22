@@ -2314,7 +2314,7 @@
   "models/heroes/lycan/lycan_armor.glb": 280908,
   "models/heroes/lycan/lycan_belt.glb": 209088,
   "models/heroes/lycan/lycan.glb": 6010576,
-  "models/heroes/lycan/lycan_fur.glb": 275592,
+  "models/heroes/lycan/lycan_fur.glb": 276320,
   "models/heroes/lycan/lycan_blades.glb": 222548,
   "models/heroes/lycan/lycan_head.glb": 972836,
   "models/heroes/lycan/lycan_wolf.glb": 5931848,
@@ -57618,7 +57618,7 @@
    ]
   ],
   "models/heroes/lycan/lycan_fur.glb": [
-   275592,
+   276320,
    1.728,
    1.304,
    1.571,
@@ -57626,13 +57626,13 @@
    0,
    [
     "lycan_fur_color_psd_38367762",
+    "glossy_cube_tga_4cca90d9",
     "default_detail2_tga_70788555",
+    "lycan_diffusewarp_psd_7c0b25f2",
     "default_fresnelwarprim_tga_d9279d65",
     "lycan_fur_metalnessmask_tga_fef2921a",
     "lycan_fur_specmask_tga_8afd03bc",
-    "lycan_fur_normal_psd_6c79db4c",
-    "lycan_diffusewarp_psd_7c0b25f2",
-    "glossy_cube_tga_4cca90d9"
+    "lycan_fur_normal_psd_6c79db4c"
    ]
   ],
   "models/heroes/magnataur/magnataur_belt.glb": [
@@ -339855,7 +339855,7 @@
   "models/heroes/lycan/lycan_belt.glb": 209088,
   "models/heroes/lycan/lycan.glb": 6010576,
   "models/heroes/lycan/lycan_blades.glb": 222548,
-  "models/heroes/lycan/lycan_fur.glb": 275592,
+  "models/heroes/lycan/lycan_fur.glb": 276320,
   "models/heroes/lycan/lycan_head.glb": 972836,
   "models/heroes/lycan/summon_wolves.glb": 3236732,
   "models/heroes/magnataur/magnataur.glb": 8291836,

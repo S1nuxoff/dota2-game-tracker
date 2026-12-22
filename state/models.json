@@ -1,5 +1,5 @@
 {
- "manifest": "7219437782484133187",
+ "manifest": "3515164364615894558",
  "models": {
   "models/heroes/antimage/antimage_weapon.vmdl": {
    "hash": "f1fb0cb6",
@@ -10313,7 +10313,7 @@
    "flex": false
   },
   "models/heroes/lycan/lycan_fur.vmdl": {
-   "hash": "56fd1e77",
+   "hash": "35aaa2a7",
    "deps": [
     "materials/default/default_detail2_tga_70788555.vtex_c",
     "materials/default/default_fresnelwarprim_tga_d9279d65.vtex_c",
@@ -323351,9 +323351,9 @@
   "models/vr/auto_chap_model.vmdl": 3089894414,
   "models/vr/helper_safearea.vmdl": 256071397
  },
- "dynamicMaterials": "71e68746",
+ "dynamicMaterials": "3ffd8218",
  "cubeMaps": {
-  "materials": "71e68746",
+  "materials": "3ffd8218",
   "files": [
    "maps/backgrounds/models/frontpage_nemestice_device/materials/metal_soft_cube_png_2a6b5c2.vtex_c",
    "maps/cavern_assets/models/crystals/bismuth_cube_psd_d6268c86.vtex_c",
